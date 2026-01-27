@@ -1,5 +1,5 @@
 <?php
-
+    
     require __DIR__ . '/Includes/config.php';
 
     require __DIR__ . '/Includes/header.php'; //body opens 

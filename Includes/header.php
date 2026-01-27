@@ -22,18 +22,24 @@
     <div class="collapse navbar-collapse" id="navbarNav">
       <ul class="navbar-nav">
         <li class="nav-item">
-          <a class="nav-link active" aria-current="page" href="index.php">Home    |</a>
+          <a class="nav-link active" aria-current="page" href="index.php">Home |</a>
         </li>
         <li class="nav-item">
-          <a class="nav-link" href="information.php">Information    |</a>
+          <a class="nav-link" href="information.php">Information |</a>
         </li>
         <li class="nav-item">
-          <a class="nav-link" href="accessibility.php">Accessibility    |</a>
+          <a class="nav-link" href="accessibility.php">Accessibility |</a>
         </li>
+      </ul>
+      
+      <ul class="navbar-nav ms-auto">
         <?php
         if (isset($_SESSION['user_id'])) {
             echo '<li class="nav-item">
-                    <a class="nav-link" href="#">Profile</a>
+                    <a class="nav-link" href="schedulingdashboard.php">Schedule an appointment |</a>
+                  </li>
+                  <li class="nav-item">
+                    <a class="nav-link" href="account.php">Account</a>
                   </li>';
         } else {
             echo '<li class="nav-item">
@@ -41,7 +47,6 @@
                   </li>';
         }
         ?>
-        </li>
       </ul>
     </div>
   </div>
