@@ -1,6 +1,5 @@
-<div class="form-container">
-    <div class="form-wrapper">
-        <h1>Register Page</h1>
+<div class="register-page">
+    <div class="register-wrapper">
 
         <?php
         if ($_SERVER["REQUEST_METHOD"] == "POST") {
@@ -49,33 +48,42 @@
         }
         ?>
 
-        <form method="POST" action="register.php">
-            <div class="mb-3">
-                <label for="first_name" class="form-label">First Name</label>
-                <input type="text" class="form-control" id="first_name" name="first_name" aria-describedby="firstNameHelp" required>
+        <h1 class="register-title">Register</h1>
+        <p class="register-subtitle">Create your account to start tracking energy usage.</p>
+
+        <form method="POST" action="register.php" class="register-form">
+            <div class="register-form-group">
+                <label for="first_name" class="register-label">First Name</label>
+                <input type="text" class="register-input" id="first_name" name="first_name" required>
             </div>
-            <div class="mb-3">
-                <label for="last_name" class="form-label">Last Name</label>
-                <input type="text" class="form-control" id="last_name" name="last_name" aria-describedby="lastNameHelp" required>
+            
+            <div class="register-form-group">
+                <label for="last_name" class="register-label">Last Name</label>
+                <input type="text" class="register-input" id="last_name" name="last_name" required>
             </div>
-            <div class="mb-3">
-                <label for="email" class="form-label">Email address</label>
-                <input type="email" class="form-control" id="email" name="email" aria-describedby="emailHelp" required>
+            
+            <div class="register-form-group">
+                <label for="email" class="register-label">Email Address</label>
+                <input type="email" class="register-input" id="email" name="email" required>
             </div>
-            <div class="mb-3">
-                <label for="password" class="form-label">Password</label>
-                <input type="password" class="form-control" id="password" name="password" required>
+            
+            <div class="register-form-group">
+                <label for="password" class="register-label">Password</label>
+                <input type="password" class="register-input" id="password" name="password" required>
             </div>
-            <div class="mb-3">
-                <label for="retype_password" class="form-label">Re-type same Password</label>
-                <input type="password" class="form-control" id="retype_password" name="retype_password" required>
+            
+            <div class="register-form-group">
+                <label for="confirm_password" class="register-label">Confirm Password</label>
+                <input type="password" class="register-input" id="confirm_password" name="confirm_password" required>
             </div>
-            <button type="submit" class="btn btn-primary">Register</button>
+            
+            <button type="submit" class="register-btn-primary">Create Account</button>
         </form>
 
-        <h2>Already have an account?</h2>
-        <p>Login by pressing the button and entering your credentials.</p>
-        
-        <button onclick="location.href='login.php'" class="btn btn-primary">Login</button>
+        <div class="register-footer">
+            <h2 class="register-footer-title">Already have an account?</h2>
+            <p class="register-footer-text">Sign in to access your dashboard.</p>
+            <button onclick="location.href='login.php'" class="register-btn-secondary">Login</button>
+        </div>
     </div>
 </div>
