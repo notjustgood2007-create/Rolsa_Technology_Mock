@@ -1,0 +1,863 @@
+.account-page {
+    padding: 50px 20px 80px;
+}
+
+.account-page .account-hero {
+    max-width: 980px;
+    margin: 0 auto 30px;
+    text-align: center;
+}
+
+.account-page .account-hero h1 {
+    margin: 0 0 10px;
+    font-family: 'Russo One', sans-serif;
+    color: #1f2a1f;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.account-page .account-subtitle {
+    margin: 0;
+    color: #4f5a4f;
+    font-weight: 500;
+}
+
+.account-page .account-container {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    padding: 0;
+}
+
+.account-page .account-shell {
+    display: grid;
+    grid-template-columns: minmax(240px, 0.95fr) minmax(0, 2.4fr) minmax(240px, 0.9fr);
+    gap: 56px;
+    align-items: start;
+    max-width: 1200px;
+    width: 100%;
+}
+
+.account-page .account-panel {
+    background-color: rgba(255, 255, 255, 0.95);
+    border: 1px solid rgba(31, 42, 31, 0.08);
+    padding: 26px;
+    border-radius: 20px;
+    box-shadow: 0 18px 40px rgba(31, 42, 31, 0.12);
+    text-align: left;
+}
+
+.account-page .account-recent,
+.account-page .account-quick-access {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.account-page .account-recent h2,
+.account-page .account-quick-access h2 {
+    margin: 0 0 10px;
+    font-family: 'Rajdhani', sans-serif;
+    font-weight: 600;
+    color: #1f2a1f;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.account-page .account-quick-divider {
+    height: 2px;
+    background: linear-gradient(90deg, rgba(203, 255, 160, 0.1), rgba(203, 255, 160, 0.9), rgba(203, 255, 160, 0.1));
+    border-radius: 999px;
+    margin: 6px 0 2px;
+}
+
+.account-page .account-admin {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.account-page .account-admin h3 {
+    margin: 0 0 10px;
+    font-family: 'Rajdhani', sans-serif;
+    font-weight: 600;
+    color: #1f2a1f;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-size: 1.3rem;
+    text-align: center;
+}
+
+body.dark-mode .account-page .account-admin h3 {
+    color: rgb(203, 255, 160);
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
+}
+
+.account-page .account-admin-button {
+    width: 100%;
+}
+
+.account-page .account-recent-card {
+    padding: 16px;
+    border-radius: 16px;
+    background: rgba(248, 250, 248, 0.9);
+    border: 1px solid rgba(203, 255, 160, 0.5);
+}
+
+.account-page .account-recent-card h3 {
+    margin: 0 0 8px;
+    font-family: 'Rajdhani', sans-serif;
+    color: #1f2a1f;
+}
+
+.account-page .account-recent-placeholder {
+    margin: 0;
+    color: #4f5a4f;
+}
+
+.account-page .account-chart-wrapper {
+    position: relative;
+    height: 220px;
+    margin-top: 10px;
+}
+
+.account-page .account-chart {
+    width: 100%;
+    height: 100%;
+}
+
+.account-page .account-upcoming {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.account-page .account-upcoming-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.account-page .account-upcoming-card {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+}
+
+.account-page .account-upcoming-media {
+    width: 80px;
+    height: 80px;
+    border-radius: 12px;
+    overflow: hidden;
+    flex: 0 0 auto;
+    border: 1px solid rgba(203, 255, 160, 0.4);
+}
+
+.account-page .account-upcoming-media img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.account-page .account-upcoming-details {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.account-page .account-upcoming-date,
+.account-page .account-upcoming-meta {
+    margin: 0;
+    font-size: 0.9rem;
+    color: #6b6f6b;
+}
+
+.account-page .account-upcoming-cancel {
+    margin-top: 8px;
+    align-self: flex-start;
+    padding: 8px 14px;
+    border-radius: 10px;
+    font-size: 0.85rem;
+    letter-spacing: 0.6px;
+    text-transform: uppercase;
+}
+
+.account-page .account-upcoming-arrow {
+    font-weight: 700;
+}
+
+.account-energy-notice {
+    margin: 10px 0 14px;
+    padding: 10px 14px;
+    border-radius: 10px;
+    background: rgba(203, 255, 160, 0.15);
+    border: 1px solid rgba(203, 255, 160, 0.6);
+    color: #1f2a1f;
+    font-weight: 600;
+}
+
+.account-modal {
+    position: fixed;
+    inset: 0;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    z-index: 2000;
+}
+
+.account-modal.is-open {
+    display: flex;
+}
+
+.account-modal-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.65);
+    backdrop-filter: blur(2px);
+}
+
+.account-modal-content {
+    position: relative;
+    z-index: 1;
+    width: min(720px, 92vw);
+    max-height: 85vh;
+    overflow-y: auto;
+    background: rgba(255, 255, 255, 0.98);
+    border-radius: 18px;
+    padding: 24px;
+    border: 2px solid rgba(203, 255, 160, 0.7);
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35);
+}
+
+.account-modal-close {
+    position: absolute;
+    top: 16px;
+    right: 16px;
+    border: none;
+    background: transparent;
+    color: #1f2a1f;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.6px;
+    cursor: pointer;
+}
+
+.account-modal-body {
+    padding-top: 24px;
+}
+
+.account-admin-queries h2 {
+    margin: 0 0 16px;
+    font-family: 'Rajdhani', sans-serif;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.account-admin-notice {
+    margin: 0 0 16px;
+    padding: 12px 16px;
+    border-radius: 12px;
+    background: rgba(203, 255, 160, 0.15);
+    border: 1px solid rgba(203, 255, 160, 0.6);
+    color: #1f2a1f;
+    font-weight: 600;
+}
+
+.account-admin-empty {
+    margin: 0;
+    color: #4f5a4f;
+}
+
+.account-admin-card {
+    margin-bottom: 18px;
+    padding: 16px;
+    border-radius: 14px;
+    background: rgba(248, 250, 248, 0.9);
+    border: 1px solid rgba(203, 255, 160, 0.6);
+}
+
+.account-admin-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 16px;
+    margin-bottom: 10px;
+    font-size: 0.9rem;
+    color: #4f5a4f;
+}
+
+.account-admin-subject {
+    font-weight: 600;
+    color: #1f2a1f;
+}
+
+.account-admin-message {
+    margin: 0 0 12px;
+    color: #1f2a1f;
+    line-height: 1.6;
+}
+
+.account-admin-form {
+    display: none;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.account-admin-form.is-visible {
+    display: flex;
+}
+
+.account-admin-card.is-active .account-admin-form {
+    display: flex;
+}
+
+.account-admin-actions {
+    display: flex;
+    justify-content: flex-start;
+}
+
+.account-admin-label {
+    font-weight: 600;
+    color: #1f2a1f;
+}
+
+.account-admin-textarea {
+    width: 100%;
+    padding: 12px 14px;
+    border-radius: 10px;
+    border: 2px solid rgba(203, 255, 160, 0.6);
+    background: rgba(255, 255, 255, 0.85);
+    font-family: 'Exo 2', sans-serif;
+    color: #1f2a1f;
+}
+
+.account-admin-input,
+.account-admin-select {
+    width: 100%;
+    padding: 12px 14px;
+    border-radius: 10px;
+    border: 2px solid rgba(203, 255, 160, 0.6);
+    background: rgba(255, 255, 255, 0.85);
+    font-family: 'Exo 2', sans-serif;
+    color: #1f2a1f;
+}
+
+.account-admin-select {
+    background: rgba(235, 235, 235, 0.95);
+}
+
+.account-admin-select option {
+    background: rgba(235, 235, 235, 0.95);
+    color: #1f2a1f;
+}
+
+.account-admin-submit {
+    align-self: flex-start;
+}
+
+.account-popup-content h3 {
+    margin-top: 0;
+    font-family: 'Rajdhani', sans-serif;
+    font-size: 1.6rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+body.account-modal-open {
+    overflow: hidden;
+}
+
+.account-page .account-main {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.account-page .account-divider {
+    height: 2px;
+    background: linear-gradient(90deg, rgba(203, 255, 160, 0.1), rgba(203, 255, 160, 0.9), rgba(203, 255, 160, 0.1));
+    border-radius: 999px;
+}
+
+.account-page .account-main-area {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.account-page .account-info {
+    padding: 24px;
+    background-color: rgba(248, 250, 248, 0.95);
+    border-radius: 14px;
+    border: 1px solid rgba(203, 255, 160, 0.6);
+    border-left: 4px solid rgb(203, 255, 160);
+}
+
+.account-page .account-info h2 {
+    color: #1f2a1f;
+    margin-bottom: 18px;
+    font-family: 'Rajdhani', sans-serif;
+    font-weight: 600;
+    text-align: left;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.account-page .account-info-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 16px;
+}
+
+.account-page .account-info-label {
+    display: block;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #6b6f6b;
+    margin-bottom: 6px;
+}
+
+.account-page .account-info-value {
+    display: block;
+    font-weight: 600;
+    color: #1f2a1f;
+}
+
+.account-page .account-features h2,
+.account-page .account-quick-access h2 {
+    color: #1f2a1f;
+    margin-bottom: 16px;
+    font-family: 'Rajdhani', sans-serif;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.account-page .account-feature-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.account-page .account-feature-popup {
+    display: flex;
+    flex-direction: column;
+    padding: 0;
+    border-radius: 18px;
+    background: rgba(248, 250, 248, 0.95);
+    border: 1px solid rgba(203, 255, 160, 0.7);
+    text-align: left;
+    cursor: pointer;
+    overflow: hidden;
+    transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.account-page .account-feature-popup:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 14px 30px rgba(31, 42, 31, 0.18);
+    border-color: rgba(203, 255, 160, 0.9);
+}
+
+.account-page .account-feature-media {
+    width: 100%;
+    height: 180px;
+    overflow: hidden;
+}
+
+.account-page .account-feature-media img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.account-page .account-feature-popup:hover .account-feature-media img {
+    transform: scale(1.05);
+}
+
+.account-page .account-feature-body {
+    padding: 18px 20px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.account-page .account-feature-body h3 {
+    margin: 0;
+    font-family: 'Rajdhani', sans-serif;
+    font-weight: 600;
+    color: #1f2a1f;
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+}
+
+.account-page .account-feature-body p {
+    margin: 0;
+    color: #4f5a4f;
+}
+
+.account-page .account-feature-meta {
+    font-size: 0.85rem;
+    color: #6b6f6b;
+    text-transform: uppercase;
+    letter-spacing: 0.6px;
+}
+
+.account-page .account-feature-divider {
+    height: 2px;
+    background: linear-gradient(90deg, rgba(203, 255, 160, 0.1), rgba(203, 255, 160, 0.9), rgba(203, 255, 160, 0.1));
+    border-radius: 999px;
+    margin: 20px 0 18px;
+}
+
+.account-page .account-feature-heading {
+    margin: 0 0 12px;
+    font-family: 'Rajdhani', sans-serif;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #1f2a1f;
+    text-align: center;
+}
+
+.account-page .account-feature-schedule {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    text-align: center;
+    width: 100%;
+    padding: 14px 18px;
+    border-radius: 14px;
+    background: rgba(0, 0, 0, 0.15);
+    border: 2px solid rgba(203, 255, 160, 0.9);
+    color: rgb(203, 255, 160);
+    text-decoration: none;
+    font-family: 'Rajdhani', sans-serif;
+    font-weight: 700;
+    font-size: 0.95rem;
+    text-transform: uppercase;
+    letter-spacing: 1.4px;
+    transition: all 0.25s ease;
+    box-shadow: 0 0 0 rgba(203, 255, 160, 0);
+    text-shadow: none;
+}
+
+.account-page .account-feature-schedule:hover {
+    background: rgba(0, 0, 0, 0.25);
+    border-color: rgba(203, 255, 160, 1);
+    transform: translateY(-2px);
+    box-shadow: 0 0 18px rgba(203, 255, 160, 0.35);
+}
+
+.account-page .account-feature-arrow {
+    font-size: 1.4rem;
+    font-weight: 700;
+}
+
+.account-page .account-quick-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 12px;
+}
+
+.account-page .account-quick-grid .btn {
+    width: 100%;
+    text-align: center;
+    padding: 12px 16px;
+    border-radius: 12px;
+    background: rgba(203, 255, 160, 0.2);
+    border: 2px solid rgba(203, 255, 160, 0.8);
+    color: #1f2a1f;
+    white-space: normal;
+    line-height: 1.2;
+    font-size: 0.95rem;
+    letter-spacing: 0.6px;
+    word-break: break-word;
+    box-shadow: 0 8px 18px rgba(31, 42, 31, 0.12);
+    transition: all 0.25s ease;
+}
+
+.account-page .account-admin .btn {
+    width: 100%;
+    text-align: center;
+    padding: 12px 16px;
+    border-radius: 12px;
+    background: rgba(203, 255, 160, 0.2);
+    border: 2px solid rgba(203, 255, 160, 0.8);
+    color: #1f2a1f;
+    white-space: normal;
+    line-height: 1.2;
+    font-size: 0.95rem;
+    letter-spacing: 0.6px;
+    word-break: break-word;
+    box-shadow: 0 8px 18px rgba(31, 42, 31, 0.12);
+    transition: all 0.25s ease;
+}
+
+.account-page .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+.account-page .btn::after {
+    content: '→';
+    opacity: 0;
+    transform: translateX(-6px);
+    transition: all 0.25s ease;
+    font-weight: 700;
+}
+
+.account-page .btn:hover::after {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+.account-page .account-quick-grid .btn:hover {
+    background: rgba(203, 255, 160, 0.45);
+    border-color: rgba(203, 255, 160, 1);
+    color: #1f2a1f;
+    transform: translateY(-2px);
+    box-shadow: 0 12px 28px rgba(31, 42, 31, 0.18);
+}
+
+.account-page .account-admin .btn:hover {
+    background: rgba(203, 255, 160, 0.45);
+    border-color: rgba(203, 255, 160, 1);
+    color: #1f2a1f;
+    transform: translateY(-2px);
+    box-shadow: 0 12px 28px rgba(31, 42, 31, 0.18);
+}
+
+.account-page .account-quick-grid .account-btn-danger {
+    background: rgba(203, 255, 160, 0.2);
+    border-color: rgba(203, 255, 160, 0.8);
+    color: #1f2a1f;
+}
+
+.account-page .account-quick-grid .account-btn-danger:hover {
+    background: rgba(220, 53, 69, 0.4);
+    border-color: rgba(220, 53, 69, 1);
+    color: #ffffff;
+    box-shadow: 0 12px 28px rgba(220, 53, 69, 0.25);
+}
+
+.account-page .account-quick-grid .account-btn-warning {
+    background: rgba(203, 255, 160, 0.2);
+    border-color: rgba(203, 255, 160, 0.8);
+    color: #1f2a1f;
+}
+
+.account-page .account-quick-grid .account-btn-warning:hover {
+    background: rgba(255, 193, 7, 0.4);
+    border-color: rgba(255, 193, 7, 1);
+    color: #1f2a1f;
+    box-shadow: 0 12px 28px rgba(255, 193, 7, 0.25);
+}
+
+body.dark-mode .account-page .account-divider {
+    background: linear-gradient(90deg, rgba(203, 255, 160, 0.2), rgba(203, 255, 160, 1), rgba(203, 255, 160, 0.2));
+}
+
+body.dark-mode .account-page .account-hero h1 {
+    color: rgb(203, 255, 160);
+    text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.8);
+}
+
+body.dark-mode .account-page .account-subtitle {
+    color: #ffffff;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.8);
+}
+
+body.dark-mode .account-page .account-panel {
+    background-color: rgba(0, 0, 0, 0.4);
+    backdrop-filter: blur(15px);
+    border: 2px solid rgba(203, 255, 160, 0.6);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+}
+
+body.dark-mode .account-page .account-feature-schedule {
+    color: rgb(203, 255, 160);
+    background: rgba(0, 0, 0, 0.25);
+    border-color: rgba(203, 255, 160, 0.9);
+}
+
+body.dark-mode .account-page .account-feature-schedule:hover {
+    background: rgba(0, 0, 0, 0.35);
+    border-color: rgba(203, 255, 160, 1);
+    box-shadow: 0 0 18px rgba(203, 255, 160, 0.35);
+}
+
+body.dark-mode .account-page .account-feature-heading {
+    color: rgb(203, 255, 160);
+}
+
+body.dark-mode .account-page .account-upcoming-cancel {
+    color: #1f2a1f;
+}
+
+body.dark-mode .account-modal-content {
+    background: rgba(20, 20, 20, 0.98);
+    border-color: rgba(203, 255, 160, 0.7);
+    color: #ffffff;
+}
+
+body.dark-mode .account-admin-notice {
+    background: rgba(203, 255, 160, 0.2);
+    border-color: rgba(203, 255, 160, 0.7);
+    color: rgb(203, 255, 160);
+}
+
+body.dark-mode .account-admin-empty,
+body.dark-mode .account-admin-meta {
+    color: rgba(255, 255, 255, 0.7);
+}
+
+body.dark-mode .account-admin-card {
+    background: rgba(255, 255, 255, 0.08);
+    border-color: rgba(203, 255, 160, 0.6);
+}
+
+body.dark-mode .account-admin-subject,
+body.dark-mode .account-admin-message,
+body.dark-mode .account-admin-label {
+    color: #ffffff;
+}
+
+body.dark-mode .account-admin-textarea {
+    background: rgba(255, 255, 255, 0.08);
+    border-color: rgba(203, 255, 160, 0.6);
+    color: #ffffff;
+}
+
+body.dark-mode .account-admin-input,
+body.dark-mode .account-admin-select {
+    background: rgba(255, 255, 255, 0.08);
+    border-color: rgba(203, 255, 160, 0.6);
+    color: #ffffff;
+}
+
+body.dark-mode .account-admin-select option {
+    background: rgba(0, 0, 0, 0.85);
+    color: #ffffff;
+}
+
+body.dark-mode .account-modal-close {
+    color: rgb(203, 255, 160);
+}
+
+body.dark-mode .account-page .account-recent h2,
+body.dark-mode .account-page .account-quick-access h2,
+body.dark-mode .account-page .account-info h2,
+body.dark-mode .account-page .account-features h2 {
+    color: rgb(203, 255, 160);
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
+}
+
+body.dark-mode .account-page .account-recent-card,
+body.dark-mode .account-page .account-info,
+body.dark-mode .account-page .account-feature-popup,
+body.dark-mode .account-page .account-upcoming-card {
+    background-color: rgba(255, 255, 255, 0.08);
+    border-color: rgba(203, 255, 160, 0.6);
+}
+
+body.dark-mode .account-page .account-feature-meta,
+body.dark-mode .account-page .account-upcoming-date,
+body.dark-mode .account-page .account-upcoming-meta {
+    color: rgba(255, 255, 255, 0.75);
+}
+
+body.dark-mode .account-page .account-recent-card h3,
+body.dark-mode .account-page .account-recent-placeholder,
+body.dark-mode .account-page .account-info-label,
+body.dark-mode .account-page .account-info-value,
+body.dark-mode .account-page .account-feature-body h3,
+body.dark-mode .account-page .account-feature-body p,
+body.dark-mode .account-page .account-upcoming-details h3 {
+    color: #ffffff;
+}
+
+@media (max-width: 900px) {
+    .account-page .account-feature-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+body.dark-mode .account-page .account-quick-grid .btn {
+    background: rgba(255, 255, 255, 0.08);
+    border-color: rgba(203, 255, 160, 0.7);
+    color: rgb(203, 255, 160);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.25);
+}
+
+body.dark-mode .account-page .account-admin .btn {
+    background: rgba(255, 255, 255, 0.08);
+    border-color: rgba(203, 255, 160, 0.7);
+    color: rgb(203, 255, 160);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.25);
+}
+
+body.dark-mode .account-page .account-quick-grid .account-btn-danger {
+    background: rgba(255, 255, 255, 0.08);
+    border-color: rgba(203, 255, 160, 0.7);
+    color: rgb(203, 255, 160);
+}
+
+body.dark-mode .account-page .account-quick-grid .account-btn-danger:hover {
+    background: rgba(220, 53, 69, 0.4);
+    border-color: rgba(220, 53, 69, 0.95);
+    color: #ffffff;
+    box-shadow: 0 10px 24px rgba(220, 53, 69, 0.3);
+}
+
+body.dark-mode .account-page .account-quick-grid .account-btn-warning {
+    background: rgba(255, 255, 255, 0.08);
+    border-color: rgba(203, 255, 160, 0.7);
+    color: rgb(203, 255, 160);
+}
+
+body.dark-mode .account-page .account-quick-grid .account-btn-warning:hover {
+    background: rgba(255, 193, 7, 0.4);
+    border-color: rgba(255, 193, 7, 0.95);
+    color: #ffffff;
+    box-shadow: 0 10px 24px rgba(255, 193, 7, 0.25);
+}
+
+body.dark-mode .account-page .account-quick-grid .btn:hover {
+    background: rgba(203, 255, 160, 0.15);
+    border-color: rgba(203, 255, 160, 0.9);
+    color: #ffffff;
+    box-shadow: 0 10px 24px rgba(203, 255, 160, 0.25);
+}
+
+body.dark-mode .account-page .account-admin .btn:hover {
+    background: rgba(203, 255, 160, 0.15);
+    border-color: rgba(203, 255, 160, 0.9);
+    color: #ffffff;
+    box-shadow: 0 10px 24px rgba(203, 255, 160, 0.25);
+}
+
+body.dark-mode .account-page .account-quick-grid .account-btn-danger:hover {
+    background: rgba(220, 53, 69, 0.4);
+    border-color: rgba(220, 53, 69, 0.95);
+    color: #ffffff;
+    box-shadow: 0 10px 24px rgba(220, 53, 69, 0.3);
+}
+
+body.dark-mode .account-page .account-quick-grid .account-btn-warning:hover {
+    background: rgba(255, 193, 7, 0.4);
+    border-color: rgba(255, 193, 7, 0.95);
+    color: #ffffff;
+    box-shadow: 0 10px 24px rgba(255, 193, 7, 0.25);
+}
+
+@media (max-width: 1080px) {
+    .account-page .account-shell {
+        grid-template-columns: 1fr;
+    }
+}

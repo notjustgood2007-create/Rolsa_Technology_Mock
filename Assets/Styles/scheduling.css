@@ -1,0 +1,351 @@
+.scheduling-page {
+    padding: 50px 20px 80px;
+}
+
+.scheduling-hero {
+    max-width: 980px;
+    margin: 0 auto 30px;
+    text-align: center;
+}
+
+.scheduling-hero h1 {
+    margin: 0 0 10px;
+    font-family: 'Russo One', sans-serif;
+    color: #1f2a1f;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.scheduling-subtitle {
+    margin: 0;
+    color: #4f5a4f;
+    font-weight: 500;
+}
+
+.scheduling-container {
+    display: flex;
+    justify-content: center;
+}
+
+.scheduling-shell {
+    display: grid;
+    grid-template-columns: minmax(0, 2.3fr) minmax(240px, 0.9fr);
+    gap: 40px;
+    max-width: 1200px;
+    width: 100%;
+}
+
+.scheduling-shell-form {
+    grid-template-columns: minmax(0, 1.4fr) minmax(240px, 0.9fr);
+}
+
+.scheduling-main {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.scheduling-side {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.scheduling-panel {
+    background-color: rgba(255, 255, 255, 0.95);
+    border: 1px solid rgba(31, 42, 31, 0.08);
+    padding: 26px;
+    border-radius: 20px;
+    box-shadow: 0 18px 40px rgba(31, 42, 31, 0.12);
+}
+
+.scheduling-panel h2 {
+    margin: 0 0 14px;
+    font-family: 'Rajdhani', sans-serif;
+    font-weight: 600;
+    color: #1f2a1f;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.scheduling-notice {
+    max-width: 1100px;
+    margin: 0 auto 24px;
+    padding: 12px 16px;
+    border-radius: 12px;
+    background: rgba(203, 255, 160, 0.15);
+    border: 1px solid rgba(203, 255, 160, 0.6);
+    color: #1f2a1f;
+    text-align: center;
+    font-weight: 600;
+}
+
+.scheduling-form {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.scheduling-field {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.scheduling-field label {
+    font-weight: 600;
+    color: #1f2a1f;
+    letter-spacing: 0.4px;
+}
+
+.scheduling-field input,
+.scheduling-field select,
+.scheduling-field textarea {
+    padding: 12px 14px;
+    border-radius: 10px;
+    border: 2px solid rgba(203, 255, 160, 0.6);
+    background: rgba(255, 255, 255, 0.9);
+    font-family: 'Exo 2', sans-serif;
+    color: #1f2a1f;
+}
+
+.scheduling-field select {
+    background: rgba(235, 235, 235, 0.95);
+}
+
+.scheduling-field select option {
+    background: rgba(235, 235, 235, 0.95);
+    color: #1f2a1f;
+}
+
+.scheduling-field textarea {
+    resize: vertical;
+}
+
+.scheduling-locked {
+    color: #4f5a4f;
+    margin: 0 0 14px;
+}
+
+.scheduling-button {
+    margin-top: 10px;
+}
+
+.scheduling-alert-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    color: #1f2a1f;
+}
+
+.scheduling-alert-badge {
+    display: inline-block;
+    margin-right: 10px;
+    padding: 4px 10px;
+    border-radius: 999px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.6px;
+}
+
+.alert-warning {
+    background: rgba(255, 193, 7, 0.25);
+    border: 1px solid rgba(255, 193, 7, 0.8);
+    color: #8a6d1f;
+}
+
+.alert-important {
+    background: rgba(220, 53, 69, 0.2);
+    border: 1px solid rgba(220, 53, 69, 0.8);
+    color: #dc3545;
+}
+
+.alert-tip {
+    background: rgba(23, 162, 184, 0.2);
+    border: 1px solid rgba(23, 162, 184, 0.8);
+    color: #17a2b8;
+}
+
+.scheduling-card {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 16px;
+    border-radius: 16px;
+    background: rgba(248, 250, 248, 0.9);
+    border: 1px solid rgba(203, 255, 160, 0.5);
+    margin-bottom: 12px;
+}
+
+.scheduling-card:last-child {
+    margin-bottom: 0;
+}
+
+.scheduling-card h3 {
+    margin: 0 0 6px;
+    font-family: 'Rajdhani', sans-serif;
+    color: #1f2a1f;
+}
+
+.scheduling-meta {
+    margin: 0;
+    color: #4f5a4f;
+    font-size: 0.9rem;
+}
+
+.scheduling-secondary {
+    padding: 10px 18px;
+    border-radius: 10px;
+    font-size: 0.9rem;
+}
+
+.scheduling-history-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 14px 0;
+    border-bottom: 1px solid rgba(203, 255, 160, 0.3);
+}
+
+.scheduling-history-item:last-child {
+    border-bottom: none;
+}
+
+.scheduling-history-item h4 {
+    margin: 0 0 6px;
+    font-family: 'Rajdhani', sans-serif;
+    color: #1f2a1f;
+}
+
+.scheduling-status {
+    padding: 6px 12px;
+    border-radius: 999px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    background: rgba(203, 255, 160, 0.2);
+    border: 1px solid rgba(203, 255, 160, 0.7);
+    color: #1f2a1f;
+    text-transform: uppercase;
+}
+
+.scheduling-actions-text {
+    margin: 0 0 14px;
+    color: #4f5a4f;
+    line-height: 1.6;
+}
+
+body.dark-mode .scheduling-hero h1 {
+    color: rgb(203, 255, 160);
+    text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.8);
+}
+
+body.dark-mode .scheduling-subtitle,
+body.dark-mode .scheduling-meta,
+body.dark-mode .scheduling-actions-text {
+    color: rgba(255, 255, 255, 0.75);
+}
+
+body.dark-mode .scheduling-panel {
+    background-color: rgba(0, 0, 0, 0.4);
+    backdrop-filter: blur(15px);
+    border: 2px solid rgba(203, 255, 160, 0.6);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+}
+
+body.dark-mode .scheduling-panel h2,
+body.dark-mode .scheduling-card h3,
+body.dark-mode .scheduling-history-item h4 {
+    color: rgb(203, 255, 160);
+}
+
+body.dark-mode .scheduling-field label {
+    color: rgba(255, 255, 255, 0.7);
+}
+
+body.dark-mode .scheduling-field input,
+body.dark-mode .scheduling-field select,
+body.dark-mode .scheduling-field textarea {
+    background: rgba(255, 255, 255, 0.12);
+    border-color: rgba(203, 255, 160, 0.45);
+    color: rgba(255, 255, 255, 0.9);
+}
+
+body.dark-mode .scheduling-field select option {
+    background: rgba(0, 0, 0, 0.85);
+    color: rgba(255, 255, 255, 0.9);
+}
+
+body.dark-mode .scheduling-card {
+    background: rgba(255, 255, 255, 0.08);
+    border-color: rgba(203, 255, 160, 0.6);
+}
+
+body.dark-mode .scheduling-status {
+    color: rgb(203, 255, 160);
+    border-color: rgba(203, 255, 160, 0.8);
+    background: rgba(255, 255, 255, 0.08);
+}
+
+body.modal-open {
+    overflow: hidden;
+}
+
+.scheduling-modal {
+    position: fixed;
+    inset: 0;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+    z-index: 1000;
+}
+
+.scheduling-modal.is-open {
+    display: flex;
+}
+
+.scheduling-modal__backdrop {
+    position: absolute;
+    inset: 0;
+    background: rgba(31, 42, 31, 0.65);
+    backdrop-filter: blur(2px);
+}
+
+.scheduling-modal__dialog {
+    position: relative;
+    width: min(720px, 100%);
+    max-height: 90vh;
+    overflow-y: auto;
+    z-index: 1;
+}
+
+.scheduling-modal__close {
+    position: absolute;
+    top: 16px;
+    right: 16px;
+    border: none;
+    background: transparent;
+    font-size: 1.8rem;
+    line-height: 1;
+    color: #1f2a1f;
+}
+
+body.dark-mode .scheduling-modal__backdrop {
+    background: rgba(0, 0, 0, 0.7);
+}
+
+body.dark-mode .scheduling-modal__close {
+    color: rgb(203, 255, 160);
+}
+
+@media (max-width: 980px) {
+    .scheduling-shell {
+        grid-template-columns: 1fr;
+    }
+}
